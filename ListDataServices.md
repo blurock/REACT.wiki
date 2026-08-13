@@ -4,13 +4,6 @@ The goal of this refactoring is to create a set of dedicated domain services for
 
 ---
 
-## User Review Required
-
-> [!NOTE]
-> No UI or backend execution logic will change. All catalog lists and detail views will continue working seamlessly, but list retrieval will be encapsulated inside domain-specific Angular services.
-
----
-
 ## Proposed Architecture
 
 ### 1. `BaseCatalogService` (Common Method Parent Class)
